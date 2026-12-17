@@ -39,4 +39,4 @@ To apply Excel data analysis techniques to transform raw sales data into meaning
 
 ## Dashboard Preview
 
-![Superstore Dashboard](Superstore-dashboard.png)
+![Superstore Dashboard](superstore-dashboard.png)
