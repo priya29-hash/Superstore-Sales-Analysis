@@ -36,3 +36,7 @@ An Excel-based data analytics project that explores supermarket sales and profit
 
 ## Project Objective
 To apply Excel data analysis techniques to transform raw sales data into meaningful business insights and an interactive dashboard.
+
+## Dashboard Preview
+
+![Supermarket Sales Dashboard](Supermarket_Dashboard.png)
